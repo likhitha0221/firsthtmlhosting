@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: antiquewhite;">
+    <h1>Forms Practicing...</h1>
+    <form>
+        <fieldset>
+            <legend>Personal details</legend>
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="enter name" required title="enter ur username"><br><br>
+        <label for="number">Phonenumber</label>
+        <input type="number" id="number" name="number"><br><br>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="1" max="200"><br><br>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Generic details</legend>
+        <label for="check">Select your subs that you r familiar:</label>
+        <input type="checkbox" id="check" name="opt1" value="html"> html
+        <input type="checkbox" id="check" name="opt2" value="css"> css
+        <br><br>
+        <label>select gender:
+            <input type="radio" name="gender" value="m">male
+            <input type="radio" name="gender" value="f">female
+        </label>
+        <br><br>
+        <label>select range:
+            <input type="range" min="0" max="10" name="rangeselect" value="range">HTML
+        </label>
+        <br><br>
+        <label>upload file:
+             <input type="file" accept=".pdf">
+        </label><br><br>
+        <label for="colour">select our favourite colour:</label>
+        <select id="colour" name="selectcolour">
+            <option>red</option>
+            <option>pink</option>
+            <option>black</option>
+            <option>white</option>
+        </select>
+        <br><br>
+        </fieldset>
+        <label for="feed">feedback:
+            <textarea id="feed" rows="5" cols="50" placeholder="enter feedback here...">
+
+            </textarea>
+        </label>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
